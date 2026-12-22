@@ -21,7 +21,7 @@ Güncellemeler otomatik gelmez. Yeni sürümü buradan indirip eskisinin üzerin
 - Her ölçeğin altında kaynaklar
 - Arama ve kategori filtreleri
 - Türkçe ve İngilizce
-- Çevrimdışı çalışır, veri toplamaz
+- Çevrimdışı çalışır
 
 ## Uyarı
 
