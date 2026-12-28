@@ -41,7 +41,7 @@ Screenshots show the Turkish interface with made-up example answers.
 
 ## Scales
 
-The 32 scales include:
+The 32 scales:
 
 | Category | Scales |
 |---|---|
@@ -54,6 +54,7 @@ The 32 scales include:
 | Movement | Hoehn-Yahr, Modified Ashworth |
 | MS | EDSS |
 | Neuromuscular | MRC Sum Score, GBS Disability Scale |
+| Epilepsy | STESS |
 
 ## Availability
 
