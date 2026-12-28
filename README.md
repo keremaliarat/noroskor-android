@@ -5,7 +5,7 @@
 <h1 align="center">NöroSkor</h1>
 
 <p align="center">
-  34 neurology scales in one free, offline app for healthcare professionals.
+  32 neurology scales in one free, offline app for healthcare professionals.
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@ Screenshots show the Turkish interface with made-up example answers.
 
 ## Scales
 
-The 34 scales include:
+The 32 scales include:
 
 | Category | Scales |
 |---|---|
@@ -53,7 +53,7 @@ The 34 scales include:
 | Cognitive / Psychiatric | Hachinski, 4AT, PHQ-9 |
 | Movement | Hoehn-Yahr, Modified Ashworth |
 | MS | EDSS |
-| Neuromuscular | MRC Sum Score, GBS Disability Scale, ALSFRS-R, MG-ADL |
+| Neuromuscular | MRC Sum Score, GBS Disability Scale |
 
 ## Availability
 
@@ -79,7 +79,7 @@ NöroSkor is a calculation and reference tool for healthcare professionals. It d
 
 ## Türkçe
 
-Nörolojide sık kullanılan 34 skorlama ölçeği tek uygulamada. Sağlık profesyonelleri için hazırlanmıştır.
+Nörolojide sık kullanılan 32 skorlama ölçeği tek uygulamada. Sağlık profesyonelleri için hazırlanmıştır.
 
 ### İndir
 
@@ -95,7 +95,7 @@ Güncellemeler otomatik gelmez. Yeni sürümü buradan indirip eskisinin üzerin
 
 ### Özellikler
 
-- NIHSS, GKS, mRS, ICH Skoru, ASPECTS ve EDSS dahil 34 ölçek
+- NIHSS, GKS, mRS, ICH Skoru, ASPECTS ve EDSS dahil 32 ölçek
 - Otomatik puan toplama ve renk kodlu yorum
 - Her ölçeğin altında kaynaklar
 - Arama ve kategori filtreleri
