@@ -5,7 +5,7 @@
 <h1 align="center">NöroSkor</h1>
 
 <p align="center">
-  34 neurology scales in one free, offline app for healthcare professionals.
+  32 neurology scales in one free, offline app for healthcare professionals.
 </p>
 
 <p align="center">
@@ -37,11 +37,11 @@ NöroSkor brings together the scoring scales neurologists and emergency teams us
 |:---:|:---:|:---:|:---:|
 | <img src="images/home.png" width="200" alt="Home screen with search and the list of scales"> | <img src="images/category.png" width="200" alt="List filtered to hemorrhage scales"> | <img src="images/nihss.png" width="200" alt="NIHSS form with a running subtotal of 5 out of 42"> | <img src="images/ich-result.png" width="200" alt="ICH Score of 3 out of 6 with its interpretation"> |
 
-Screenshots show the Turkish interface with made-up example answers.
+Screenshots show the Turkish interface with made-up example answers. They come from an earlier version that listed 34 scales.
 
 ## Scales
 
-The 34 scales include:
+The 32 scales:
 
 | Category | Scales |
 |---|---|
@@ -53,7 +53,8 @@ The 34 scales include:
 | Cognitive / Psychiatric | Hachinski, 4AT, PHQ-9 |
 | Movement | Hoehn-Yahr, Modified Ashworth |
 | MS | EDSS |
-| Neuromuscular | MRC Sum Score, GBS Disability Scale, ALSFRS-R, MG-ADL |
+| Neuromuscular | MRC Sum Score, GBS Disability Scale |
+| Epilepsy | STESS |
 
 ## Availability
 
@@ -79,7 +80,7 @@ NöroSkor is a calculation and reference tool for healthcare professionals. It d
 
 ## Türkçe
 
-Nörolojide sık kullanılan 34 skorlama ölçeği tek uygulamada. Sağlık profesyonelleri için hazırlanmıştır.
+Nörolojide sık kullanılan 32 skorlama ölçeği tek uygulamada. Sağlık profesyonelleri için hazırlanmıştır.
 
 ### İndir
 
@@ -95,7 +96,7 @@ Güncellemeler otomatik gelmez. Yeni sürümü buradan indirip eskisinin üzerin
 
 ### Özellikler
 
-- NIHSS, GKS, mRS, ICH Skoru, ASPECTS ve EDSS dahil 34 ölçek
+- NIHSS, GKS, mRS, ICH Skoru, ASPECTS ve EDSS dahil 32 ölçek
 - Otomatik puan toplama ve renk kodlu yorum
 - Her ölçeğin altında kaynaklar
 - Arama ve kategori filtreleri
